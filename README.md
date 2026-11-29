@@ -249,7 +249,7 @@ For final compiles, I recommend:
 > [!IMPORTANT]
 > All rights to the original maps, textures, and related assets belong to their respective authors and rights holders. This is a non-commercial community project made for preservation, education, and modding purposes, and it is not affiliated with or endorsed by Valve Corporation or any other rights holder.
 
-If you are an original author or rights holder and would like your map removed from this repository, please [open an issue](../../issues) or contact me on Discord (`your_discord_here`), and it will be taken down promptly.
+If you are an original author or rights holder and would like your map removed from this repository, please [open an issue](../../issues) or contact me on Discord (`kolokola777`), and it will be taken down promptly.
 
 ---
 
