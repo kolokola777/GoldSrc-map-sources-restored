@@ -260,7 +260,7 @@ If you are an original author or rights holder and would like your map removed f
 | [autisoid](https://github.com/autisoid) | General help with maps |
 | [seedee](https://github.com/seedee) | `de_dust2` |
 | [IfIKnewThat](https://gamebanana.com/members/1725410) | `as_forest` |
-| [BotSkipper](https://github.com/BotSkipper) | `ag_tricks`, general help, bug hunting, testing |
+| [BotSkipper](https://github.com/BotSkipper) | `agtricks`, general help, bug hunting, testing |
 
 ### Special Thanks
 
