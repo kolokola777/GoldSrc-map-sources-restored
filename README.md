@@ -79,7 +79,7 @@ If you would like to contribute your own rebuild, please keep in mind that quali
 |-----|--------|
 | de_airstrip | 🔵 In Progress |
 | de_aztec | ✅ Finished |
-| de_cbble | 🕓 Planned |
+| de_cbble | 🔵 In Progress |
 | de_chateau | 🕓 Planned |
 | de_dust | 🕓 Planned |
 | de_dust2 | ✅ Finished |
@@ -88,7 +88,7 @@ If you would like to contribute your own rebuild, please keep in mind that quali
 | de_piranesi | 🕓 Planned |
 | de_prodigy | 🕓 Planned |
 | de_storm | 🕓 Planned |
-| de_survivor | 🕓 Planned |
+| de_survivor | 🔵 In Progress |
 | de_torn | 🕓 Planned |
 | de_train | ✅ Finished |
 | de_vertigo | ✅ Finished |
@@ -112,7 +112,7 @@ If you would like to contribute your own rebuild, please keep in mind that quali
 
 | Map | Status |
 |-----|--------|
-| *coming soon* | 🕓 Planned |
+| de_vostok_cz | ✅ Finished |
 
 </details>
 
