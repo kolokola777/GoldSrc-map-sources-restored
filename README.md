@@ -71,7 +71,7 @@ If you would like to contribute your own rebuild, please keep in mind that quali
 | ⏳ Low Priority | Will likely be rebuilt, but last |
 
 <details>
-<summary><b>Counter-Strike 1.6</b> — 13 / 24 finished</summary>
+<summary><b>Counter-Strike 1.6</b></summary>
 
 <br>
 
@@ -266,6 +266,7 @@ If you are an original author or rights holder and would like your map removed f
 
 - [SamVanheer](https://github.com/SamVanheer) for the [UnifiedSdk.MapDecompiler](https://github.com/twhl-community/HalfLife.UnifiedSdk.MapDecompiler)
 - XaeroX for [J.A.C.K.](https://jack.hlfx.ru/en/)
+- [BlackShadow](https://github.com/reBlackShadow/) for [RadBruter](https://github.com/reBlackShadow/RadBruter)
 
 ## License
 
